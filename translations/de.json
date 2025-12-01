@@ -1,0 +1,63 @@
+{
+    "nav": {
+        "products": "Produkte",
+        "solutions": "Lösungen",
+        "howItWorks": "Wie es funktioniert",
+        "resources": "Ressourcen",
+        "company": "Unternehmen",
+        "pricing": "Preise",
+        "contact": "Kontakt",
+        "adminPanel": "Admin-Panel"
+    },
+    "hero": {
+        "title": "Optimieren Sie die Verteilung und senken Sie die Kosten",
+        "subtitle": "Die führende Plattform für konforme digitale Wertpapiere. Ausgeben, verwalten und verteilen Sie tokenisierte Vermögenswerte mit Infrastruktur auf Unternehmensniveau.",
+        "cta": "Jetzt starten",
+        "stats": {
+            "tokenized": "Tokenisiert",
+            "customers": "Kunden",
+            "events": "Verarbeitete Ereignisse"
+        }
+    },
+    "features": {
+        "title": "Tokenisierung auf Unternehmensniveau leicht gemacht",
+        "subtitle": "Alles, was Sie zum Starten und Verwalten konformer digitaler Wertpapiere benötigen",
+        "issue": {
+            "title": "Ausgeben",
+            "description": "Erstellen Sie konforme Sicherheitstoken in Minuten mit unserer No-Code-Plattform"
+        },
+        "manage": {
+            "title": "Verwalten",
+            "description": "Automatisierte Compliance, Kapitaltabellenverwaltung und Investor Relations"
+        },
+        "distribute": {
+            "title": "Verteilen",
+            "description": "Nahtlose Verteilung über mehrere Gerichtsbarkeiten und Plattformen hinweg"
+        }
+    },
+    "pricing": {
+        "title": "Flexible Pläne für jede Phase der Tokenisierung",
+        "subtitle": "Wählen Sie den Plan, der zu Ihren Bedürfnissen passt. Skalieren Sie nahtlos, während Ihre Vermögenswerte wachsen.",
+        "starter": {
+            "name": "Starter",
+            "description": "Perfekt für Startups und kleine Projekte, die ihre Tokenisierungsreise beginnen.",
+            "button": "Jetzt starten"
+        },
+        "professional": {
+            "name": "Professionell",
+            "description": "Für wachsende Unternehmen, die erweiterte Compliance und Anpassung benötigen.",
+            "button": "Kostenlose Testversion starten"
+        },
+        "enterprise": {
+            "name": "Enterprise",
+            "description": "Maßgeschneiderte Lösungen für große Institutionen und Hochvolumen-Emittenten.",
+            "button": "Vertrieb kontaktieren"
+        }
+    },
+    "common": {
+        "learnMore": "Mehr erfahren",
+        "getStarted": "Jetzt starten",
+        "contactUs": "Kontaktieren Sie uns",
+        "readMore": "Weiterlesen"
+    }
+}

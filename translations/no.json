@@ -1,0 +1,63 @@
+{
+    "nav": {
+        "products": "Produkter",
+        "solutions": "Løsninger",
+        "howItWorks": "Hvordan Det Fungerer",
+        "resources": "Ressurser",
+        "company": "Selskap",
+        "pricing": "Priser",
+        "contact": "Kontakt",
+        "adminPanel": "Adminpanel"
+    },
+    "hero": {
+        "title": "Effektiviser Distribusjon og Reduser Kostnader",
+        "subtitle": "Den ledende plattformen for kompatible digitale verdipapirer. Utsted, administrer og distribuer tokeniserte eiendeler med infrastruktur i bedriftsklasse.",
+        "cta": "Kom I Gang",
+        "stats": {
+            "tokenized": "Tokenisert",
+            "customers": "Kunder",
+            "events": "Behandlede Hendelser"
+        }
+    },
+    "features": {
+        "title": "Tokenisering i Bedriftsklasse Forenklet",
+        "subtitle": "Alt du trenger for å lansere og administrere kompatible digitale verdipapirer",
+        "issue": {
+            "title": "Utsted",
+            "description": "Opprett kompatible sikkerhetstokens på minutter med vår no-code-plattform"
+        },
+        "manage": {
+            "title": "Administrer",
+            "description": "Automatisert overholdelse, administrasjon av kapitaltabell og investorrelasjoner"
+        },
+        "distribute": {
+            "title": "Distribuer",
+            "description": "Sømløs distribusjon på tvers av flere jurisdiksjoner og plattformer"
+        }
+    },
+    "pricing": {
+        "title": "Fleksible Planer for Hvert Trinn av Tokenisering",
+        "subtitle": "Velg planen som passer dine behov. Skaler sømløst etter hvert som eiendelene dine vokser.",
+        "starter": {
+            "name": "Starter",
+            "description": "Perfekt for startups og små prosjekter som starter sin tokeniseringsreise.",
+            "button": "Kom I Gang"
+        },
+        "professional": {
+            "name": "Profesjonell",
+            "description": "For voksende selskaper som trenger avansert overholdelse og tilpasning.",
+            "button": "Start Gratis Prøveperiode"
+        },
+        "enterprise": {
+            "name": "Enterprise",
+            "description": "Skreddersydde løsninger for store institusjoner og høyvolumutstedere.",
+            "button": "Kontakt Salg"
+        }
+    },
+    "common": {
+        "learnMore": "Lær Mer",
+        "getStarted": "Kom I Gang",
+        "contactUs": "Kontakt Oss",
+        "readMore": "Les Mer"
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "nav": {
+        "products": "Producten",
+        "solutions": "Oplossingen",
+        "howItWorks": "Hoe Het Werkt",
+        "resources": "Bronnen",
+        "company": "Bedrijf",
+        "pricing": "Prijzen",
+        "contact": "Contact",
+        "adminPanel": "Admin Paneel"
+    },
+    "hero": {
+        "title": "Stroomlijn Distributie en Verlaag Kosten",
+        "subtitle": "Het toonaangevende platform voor conforme digitale effecten. Uitgifte, beheer en distributie van getokeniseerde activa met infrastructuur op ondernemingsniveau.",
+        "cta": "Aan de Slag",
+        "stats": {
+            "tokenized": "Getokeniseerd",
+            "customers": "Klanten",
+            "events": "Verwerkte Gebeurtenissen"
+        }
+    },
+    "features": {
+        "title": "Tokenisatie op Ondernemingsniveau Eenvoudig Gemaakt",
+        "subtitle": "Alles wat u nodig heeft om conforme digitale effecten te lanceren en te beheren",
+        "issue": {
+            "title": "Uitgeven",
+            "description": "Creëer conforme beveiligingstokens in minuten met ons no-code platform"
+        },
+        "manage": {
+            "title": "Beheren",
+            "description": "Geautomatiseerde compliance, kapitalisatietabelbeheer en investeerdersrelaties"
+        },
+        "distribute": {
+            "title": "Distribueren",
+            "description": "Naadloze distributie over meerdere jurisdicties en platforms"
+        }
+    },
+    "pricing": {
+        "title": "Flexibele Plannen voor Elke Fase van Tokenisatie",
+        "subtitle": "Kies het plan dat bij uw behoeften past. Schaal naadloos naarmate uw activa groeien.",
+        "starter": {
+            "name": "Starter",
+            "description": "Perfect voor startups en kleine projecten die hun tokenisatiereis beginnen.",
+            "button": "Aan de Slag"
+        },
+        "professional": {
+            "name": "Professioneel",
+            "description": "Voor groeiende bedrijven die geavanceerde compliance en maatwerk nodig hebben.",
+            "button": "Start Gratis Proefperiode"
+        },
+        "enterprise": {
+            "name": "Enterprise",
+            "description": "Op maat gemaakte oplossingen voor grote instellingen en uitgevers met hoog volume.",
+            "button": "Contact Verkoop"
+        }
+    },
+    "common": {
+        "learnMore": "Meer Informatie",
+        "getStarted": "Aan de Slag",
+        "contactUs": "Neem Contact Op",
+        "readMore": "Lees Meer"
+    }
+}

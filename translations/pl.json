@@ -1,0 +1,63 @@
+{
+    "nav": {
+        "products": "Produkty",
+        "solutions": "Rozwiązania",
+        "howItWorks": "Jak To Działa",
+        "resources": "Zasoby",
+        "company": "Firma",
+        "pricing": "Cennik",
+        "contact": "Kontakt",
+        "adminPanel": "Panel Administratora"
+    },
+    "hero": {
+        "title": "Usprawnij Dystrybucję i Obniż Koszty",
+        "subtitle": "Wiodąca platforma dla zgodnych cyfrowych papierów wartościowych. Emituj, zarządzaj i dystrybuuj tokenizowane aktywa z infrastrukturą klasy korporacyjnej.",
+        "cta": "Rozpocznij",
+        "stats": {
+            "tokenized": "Ztokenizowane",
+            "customers": "Klienci",
+            "events": "Przetworzone Zdarzenia"
+        }
+    },
+    "features": {
+        "title": "Tokenizacja Klasy Korporacyjnej Uproszczona",
+        "subtitle": "Wszystko, czego potrzebujesz do uruchomienia i zarządzania zgodnymi cyfrowymi papierami wartościowymi",
+        "issue": {
+            "title": "Emituj",
+            "description": "Twórz zgodne tokeny bezpieczeństwa w minuty dzięki naszej platformie bez kodu"
+        },
+        "manage": {
+            "title": "Zarządzaj",
+            "description": "Zautomatyzowana zgodność, zarządzanie tabelą kapitalizacji i relacje z inwestorami"
+        },
+        "distribute": {
+            "title": "Dystrybuuj",
+            "description": "Bezproblemowa dystrybucja w wielu jurysdykcjach i platformach"
+        }
+    },
+    "pricing": {
+        "title": "Elastyczne Plany dla Każdego Etapu Tokenizacji",
+        "subtitle": "Wybierz plan, który odpowiada Twoim potrzebom. Skaluj płynnie wraz ze wzrostem aktywów.",
+        "starter": {
+            "name": "Starter",
+            "description": "Idealny dla startupów i małych projektów rozpoczynających swoją podróż tokenizacji.",
+            "button": "Rozpocznij"
+        },
+        "professional": {
+            "name": "Profesjonalny",
+            "description": "Dla rozwijających się firm wymagających zaawansowanej zgodności i dostosowania.",
+            "button": "Rozpocznij Darmowy Okres Próbny"
+        },
+        "enterprise": {
+            "name": "Enterprise",
+            "description": "Dostosowane rozwiązania dla dużych instytucji i emitentów o dużej objętości.",
+            "button": "Skontaktuj Się z Działem Sprzedaży"
+        }
+    },
+    "common": {
+        "learnMore": "Dowiedz Się Więcej",
+        "getStarted": "Rozpocznij",
+        "contactUs": "Skontaktuj Się z Nami",
+        "readMore": "Czytaj Więcej"
+    }
+}

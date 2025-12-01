@@ -1,0 +1,63 @@
+{
+    "nav": {
+        "products": "Products",
+        "solutions": "Solutions",
+        "howItWorks": "How It Works",
+        "resources": "Resources",
+        "company": "Company",
+        "pricing": "Pricing",
+        "contact": "Contact",
+        "adminPanel": "Admin Panel"
+    },
+    "hero": {
+        "title": "Streamline Distribution and Cut Costs",
+        "subtitle": "The leading platform for compliant digital securities. Issue, manage, and distribute tokenized assets with enterprise-grade infrastructure.",
+        "cta": "Get Started",
+        "stats": {
+            "tokenized": "Tokenized",
+            "customers": "Customers",
+            "events": "Events Processed"
+        }
+    },
+    "features": {
+        "title": "Enterprise-Grade Tokenization Made Simple",
+        "subtitle": "Everything you need to launch and manage compliant digital securities",
+        "issue": {
+            "title": "Issue",
+            "description": "Create compliant security tokens in minutes with our no-code platform"
+        },
+        "manage": {
+            "title": "Manage",
+            "description": "Automated compliance, cap table management, and investor relations"
+        },
+        "distribute": {
+            "title": "Distribute",
+            "description": "Seamless distribution across multiple jurisdictions and platforms"
+        }
+    },
+    "pricing": {
+        "title": "Flexible Plans for Every Stage of Tokenization",
+        "subtitle": "Choose the plan that fits your needs. Scale seamlessly as your assets grow.",
+        "starter": {
+            "name": "Starter",
+            "description": "Perfect for startups and small projects starting their tokenization journey.",
+            "button": "Get Started"
+        },
+        "professional": {
+            "name": "Professional",
+            "description": "For growing companies needing advanced compliance and customization.",
+            "button": "Start Free Trial"
+        },
+        "enterprise": {
+            "name": "Enterprise",
+            "description": "Tailored solutions for large institutions and high-volume issuers.",
+            "button": "Contact Sales"
+        }
+    },
+    "common": {
+        "learnMore": "Learn More",
+        "getStarted": "Get Started",
+        "contactUs": "Contact Us",
+        "readMore": "Read More"
+    }
+}

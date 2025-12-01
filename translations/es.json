@@ -1,0 +1,63 @@
+{
+    "nav": {
+        "products": "Productos",
+        "solutions": "Soluciones",
+        "howItWorks": "Cómo Funciona",
+        "resources": "Recursos",
+        "company": "Empresa",
+        "pricing": "Precios",
+        "contact": "Contacto",
+        "adminPanel": "Panel de Administración"
+    },
+    "hero": {
+        "title": "Optimice la Distribución y Reduzca Costos",
+        "subtitle": "La plataforma líder para valores digitales conformes. Emita, gestione y distribuya activos tokenizados con infraestructura de nivel empresarial.",
+        "cta": "Comenzar",
+        "stats": {
+            "tokenized": "Tokenizado",
+            "customers": "Clientes",
+            "events": "Eventos Procesados"
+        }
+    },
+    "features": {
+        "title": "Tokenización de Nivel Empresarial Simplificada",
+        "subtitle": "Todo lo que necesita para lanzar y gestionar valores digitales conformes",
+        "issue": {
+            "title": "Emitir",
+            "description": "Cree tokens de seguridad conformes en minutos con nuestra plataforma sin código"
+        },
+        "manage": {
+            "title": "Gestionar",
+            "description": "Cumplimiento automatizado, gestión de tabla de capitalización y relaciones con inversores"
+        },
+        "distribute": {
+            "title": "Distribuir",
+            "description": "Distribución perfecta en múltiples jurisdicciones y plataformas"
+        }
+    },
+    "pricing": {
+        "title": "Planes Flexibles para Cada Etapa de Tokenización",
+        "subtitle": "Elija el plan que se adapte a sus necesidades. Escale sin problemas a medida que crecen sus activos.",
+        "starter": {
+            "name": "Inicial",
+            "description": "Perfecto para startups y proyectos pequeños que comienzan su viaje de tokenización.",
+            "button": "Comenzar"
+        },
+        "professional": {
+            "name": "Profesional",
+            "description": "Para empresas en crecimiento que necesitan cumplimiento avanzado y personalización.",
+            "button": "Iniciar Prueba Gratuita"
+        },
+        "enterprise": {
+            "name": "Empresarial",
+            "description": "Soluciones personalizadas para grandes instituciones y emisores de alto volumen.",
+            "button": "Contactar Ventas"
+        }
+    },
+    "common": {
+        "learnMore": "Saber Más",
+        "getStarted": "Comenzar",
+        "contactUs": "Contáctenos",
+        "readMore": "Leer Más"
+    }
+}

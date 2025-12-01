@@ -1,0 +1,63 @@
+{
+    "nav": {
+        "products": "Produits",
+        "solutions": "Solutions",
+        "howItWorks": "Comment Ça Marche",
+        "resources": "Ressources",
+        "company": "Entreprise",
+        "pricing": "Tarifs",
+        "contact": "Contact",
+        "adminPanel": "Panneau d'Administration"
+    },
+    "hero": {
+        "title": "Rationalisez la Distribution et Réduisez les Coûts",
+        "subtitle": "La plateforme leader pour les titres numériques conformes. Émettez, gérez et distribuez des actifs tokenisés avec une infrastructure de niveau entreprise.",
+        "cta": "Commencer",
+        "stats": {
+            "tokenized": "Tokenisé",
+            "customers": "Clients",
+            "events": "Événements Traités"
+        }
+    },
+    "features": {
+        "title": "Tokenisation de Niveau Entreprise Simplifiée",
+        "subtitle": "Tout ce dont vous avez besoin pour lancer et gérer des titres numériques conformes",
+        "issue": {
+            "title": "Émettre",
+            "description": "Créez des jetons de sécurité conformes en quelques minutes avec notre plateforme sans code"
+        },
+        "manage": {
+            "title": "Gérer",
+            "description": "Conformité automatisée, gestion de la table de capitalisation et relations avec les investisseurs"
+        },
+        "distribute": {
+            "title": "Distribuer",
+            "description": "Distribution transparente dans plusieurs juridictions et plateformes"
+        }
+    },
+    "pricing": {
+        "title": "Plans Flexibles pour Chaque Étape de Tokenisation",
+        "subtitle": "Choisissez le plan qui correspond à vos besoins. Évoluez en toute transparence à mesure que vos actifs se développent.",
+        "starter": {
+            "name": "Débutant",
+            "description": "Parfait pour les startups et les petits projets qui commencent leur parcours de tokenisation.",
+            "button": "Commencer"
+        },
+        "professional": {
+            "name": "Professionnel",
+            "description": "Pour les entreprises en croissance nécessitant une conformité avancée et une personnalisation.",
+            "button": "Démarrer l'Essai Gratuit"
+        },
+        "enterprise": {
+            "name": "Entreprise",
+            "description": "Solutions sur mesure pour les grandes institutions et les émetteurs à haut volume.",
+            "button": "Contacter les Ventes"
+        }
+    },
+    "common": {
+        "learnMore": "En Savoir Plus",
+        "getStarted": "Commencer",
+        "contactUs": "Nous Contacter",
+        "readMore": "Lire Plus"
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "nav": {
+        "products": "Tuotteet",
+        "solutions": "Ratkaisut",
+        "howItWorks": "Miten Se Toimii",
+        "resources": "Resurssit",
+        "company": "Yritys",
+        "pricing": "Hinnoittelu",
+        "contact": "Yhteystiedot",
+        "adminPanel": "Hallintapaneeli"
+    },
+    "hero": {
+        "title": "Tehosta Jakelua ja Vähennä Kustannuksia",
+        "subtitle": "Johtava alusta yhteensopivalle digitaaliselle arvopaperille. Laske liikkeeseen, hallitse ja jaa tokenoituja varoja yritystason infrastruktuurilla.",
+        "cta": "Aloita",
+        "stats": {
+            "tokenized": "Tokenoitu",
+            "customers": "Asiakkaat",
+            "events": "Käsitellyt Tapahtumat"
+        }
+    },
+    "features": {
+        "title": "Yritystason Tokenointi Yksinkertaistettuna",
+        "subtitle": "Kaikki mitä tarvitset yhteensopivien digitaalisten arvopapereiden käynnistämiseen ja hallintaan",
+        "issue": {
+            "title": "Laske Liikkeeseen",
+            "description": "Luo yhteensopivia turvatokeneja minuuteissa no-code-alustallamme"
+        },
+        "manage": {
+            "title": "Hallitse",
+            "description": "Automatisoitu vaatimustenmukaisuus, pääomataulukon hallinta ja sijoittajasuhteet"
+        },
+        "distribute": {
+            "title": "Jaa",
+            "description": "Saumaton jakelu useiden lainkäyttöalueiden ja alustojen välillä"
+        }
+    },
+    "pricing": {
+        "title": "Joustavat Suunnitelmat Jokaiselle Tokenoinnin Vaiheelle",
+        "subtitle": "Valitse tarpeisiisi sopiva suunnitelma. Skaalaa saumattomasti varojesi kasvaessa.",
+        "starter": {
+            "name": "Aloittaja",
+            "description": "Täydellinen startupeille ja pienille projekteille, jotka aloittavat tokenointimatkansa.",
+            "button": "Aloita"
+        },
+        "professional": {
+            "name": "Ammattilainen",
+            "description": "Kasvaville yrityksille, jotka tarvitsevat edistynyttä vaatimustenmukaisuutta ja mukautusta.",
+            "button": "Aloita Ilmainen Kokeilu"
+        },
+        "enterprise": {
+            "name": "Yritys",
+            "description": "Räätälöidyt ratkaisut suurille laitoksille ja suurivolyymisille liikkeeseenlaskijoille.",
+            "button": "Ota Yhteyttä Myyntiin"
+        }
+    },
+    "common": {
+        "learnMore": "Lue Lisää",
+        "getStarted": "Aloita",
+        "contactUs": "Ota Yhteyttä",
+        "readMore": "Lue Lisää"
+    }
+}

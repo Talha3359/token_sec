@@ -1,0 +1,63 @@
+{
+    "nav": {
+        "products": "Produkter",
+        "solutions": "Lösningar",
+        "howItWorks": "Hur Det Fungerar",
+        "resources": "Resurser",
+        "company": "Företag",
+        "pricing": "Priser",
+        "contact": "Kontakt",
+        "adminPanel": "Adminpanel"
+    },
+    "hero": {
+        "title": "Effektivisera Distribution och Sänk Kostnader",
+        "subtitle": "Den ledande plattformen för kompatibla digitala värdepapper. Utfärda, hantera och distribuera tokeniserade tillgångar med infrastruktur i företagsklass.",
+        "cta": "Kom Igång",
+        "stats": {
+            "tokenized": "Tokeniserad",
+            "customers": "Kunder",
+            "events": "Bearbetade Händelser"
+        }
+    },
+    "features": {
+        "title": "Tokenisering i Företagsklass Förenklad",
+        "subtitle": "Allt du behöver för att lansera och hantera kompatibla digitala värdepapper",
+        "issue": {
+            "title": "Utfärda",
+            "description": "Skapa kompatibla säkerhetstokens på minuter med vår no-code-plattform"
+        },
+        "manage": {
+            "title": "Hantera",
+            "description": "Automatiserad efterlevnad, hantering av kapitaltabell och investerarrelationer"
+        },
+        "distribute": {
+            "title": "Distribuera",
+            "description": "Sömlös distribution över flera jurisdiktioner och plattformar"
+        }
+    },
+    "pricing": {
+        "title": "Flexibla Planer för Varje Steg av Tokenisering",
+        "subtitle": "Välj den plan som passar dina behov. Skala sömlöst när dina tillgångar växer.",
+        "starter": {
+            "name": "Starter",
+            "description": "Perfekt för startups och små projekt som börjar sin tokeniseringsresa.",
+            "button": "Kom Igång"
+        },
+        "professional": {
+            "name": "Professionell",
+            "description": "För växande företag som behöver avancerad efterlevnad och anpassning.",
+            "button": "Starta Gratis Provperiod"
+        },
+        "enterprise": {
+            "name": "Enterprise",
+            "description": "Skräddarsydda lösningar för stora institutioner och högvolymutgivare.",
+            "button": "Kontakta Försäljning"
+        }
+    },
+    "common": {
+        "learnMore": "Lär Dig Mer",
+        "getStarted": "Kom Igång",
+        "contactUs": "Kontakta Oss",
+        "readMore": "Läs Mer"
+    }
+}

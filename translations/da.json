@@ -1,0 +1,63 @@
+{
+    "nav": {
+        "products": "Produkter",
+        "solutions": "Løsninger",
+        "howItWorks": "Sådan Fungerer Det",
+        "resources": "Ressourcer",
+        "company": "Virksomhed",
+        "pricing": "Priser",
+        "contact": "Kontakt",
+        "adminPanel": "Adminpanel"
+    },
+    "hero": {
+        "title": "Strømlin Distribution og Reducer Omkostninger",
+        "subtitle": "Den førende platform for kompatible digitale værdipapirer. Udsted, administrer og distribuer tokeniserede aktiver med infrastruktur i virksomhedsklasse.",
+        "cta": "Kom I Gang",
+        "stats": {
+            "tokenized": "Tokeniseret",
+            "customers": "Kunder",
+            "events": "Behandlede Begivenheder"
+        }
+    },
+    "features": {
+        "title": "Tokenisering i Virksomhedsklasse Forenklet",
+        "subtitle": "Alt hvad du behøver for at lancere og administrere kompatible digitale værdipapirer",
+        "issue": {
+            "title": "Udsted",
+            "description": "Opret kompatible sikkerhedstokens på minutter med vores no-code-platform"
+        },
+        "manage": {
+            "title": "Administrer",
+            "description": "Automatiseret overholdelse, administration af kapitaltabel og investorrelationer"
+        },
+        "distribute": {
+            "title": "Distribuer",
+            "description": "Problemfri distribution på tværs af flere jurisdiktioner og platforme"
+        }
+    },
+    "pricing": {
+        "title": "Fleksible Planer til Hvert Trin af Tokenisering",
+        "subtitle": "Vælg den plan, der passer til dine behov. Skaler problemfrit, efterhånden som dine aktiver vokser.",
+        "starter": {
+            "name": "Starter",
+            "description": "Perfekt til startups og små projekter, der starter deres tokeniseringsrejse.",
+            "button": "Kom I Gang"
+        },
+        "professional": {
+            "name": "Professionel",
+            "description": "Til voksende virksomheder, der har brug for avanceret overholdelse og tilpasning.",
+            "button": "Start Gratis Prøveperiode"
+        },
+        "enterprise": {
+            "name": "Enterprise",
+            "description": "Skræddersyede løsninger til store institutioner og højvolumenudstedere.",
+            "button": "Kontakt Salg"
+        }
+    },
+    "common": {
+        "learnMore": "Lær Mere",
+        "getStarted": "Kom I Gang",
+        "contactUs": "Kontakt Os",
+        "readMore": "Læs Mere"
+    }
+}

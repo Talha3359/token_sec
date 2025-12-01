@@ -1,0 +1,63 @@
+{
+    "nav": {
+        "products": "产品",
+        "solutions": "解决方案",
+        "howItWorks": "工作原理",
+        "resources": "资源",
+        "company": "公司",
+        "pricing": "定价",
+        "contact": "联系",
+        "adminPanel": "管理面板"
+    },
+    "hero": {
+        "title": "简化分发并降低成本",
+        "subtitle": "领先的合规数字证券平台。使用企业级基础设施发行、管理和分发代币化资产。",
+        "cta": "开始使用",
+        "stats": {
+            "tokenized": "已代币化",
+            "customers": "客户",
+            "events": "已处理事件"
+        }
+    },
+    "features": {
+        "title": "企业级代币化变得简单",
+        "subtitle": "启动和管理合规数字证券所需的一切",
+        "issue": {
+            "title": "发行",
+            "description": "使用我们的无代码平台在几分钟内创建合规的安全代币"
+        },
+        "manage": {
+            "title": "管理",
+            "description": "自动化合规、股权表管理和投资者关系"
+        },
+        "distribute": {
+            "title": "分发",
+            "description": "跨多个司法管辖区和平台无缝分发"
+        }
+    },
+    "pricing": {
+        "title": "适合代币化每个阶段的灵活计划",
+        "subtitle": "选择适合您需求的计划。随着资产增长无缝扩展。",
+        "starter": {
+            "name": "入门版",
+            "description": "非常适合开始代币化之旅的初创公司和小型项目。",
+            "button": "开始使用"
+        },
+        "professional": {
+            "name": "专业版",
+            "description": "适合需要高级合规和定制的成长型公司。",
+            "button": "开始免费试用"
+        },
+        "enterprise": {
+            "name": "企业版",
+            "description": "为大型机构和高容量发行人量身定制的解决方案。",
+            "button": "联系销售"
+        }
+    },
+    "common": {
+        "learnMore": "了解更多",
+        "getStarted": "开始使用",
+        "contactUs": "联系我们",
+        "readMore": "阅读更多"
+    }
+}

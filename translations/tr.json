@@ -1,0 +1,63 @@
+{
+    "nav": {
+        "products": "Ürünler",
+        "solutions": "Çözümler",
+        "howItWorks": "Nasıl Çalışır",
+        "resources": "Kaynaklar",
+        "company": "Şirket",
+        "pricing": "Fiyatlandırma",
+        "contact": "İletişim",
+        "adminPanel": "Yönetici Paneli"
+    },
+    "hero": {
+        "title": "Dağıtımı Kolaylaştırın ve Maliyetleri Düşürün",
+        "subtitle": "Uyumlu dijital menkul kıymetler için önde gelen platform. Kurumsal düzeyde altyapı ile tokenize edilmiş varlıkları çıkarın, yönetin ve dağıtın.",
+        "cta": "Başlayın",
+        "stats": {
+            "tokenized": "Tokenize Edildi",
+            "customers": "Müşteriler",
+            "events": "İşlenen Olaylar"
+        }
+    },
+    "features": {
+        "title": "Kurumsal Düzeyde Tokenizasyon Basitleştirildi",
+        "subtitle": "Uyumlu dijital menkul kıymetleri başlatmak ve yönetmek için ihtiyacınız olan her şey",
+        "issue": {
+            "title": "Çıkar",
+            "description": "Kodsuz platformumuzla dakikalar içinde uyumlu güvenlik tokenları oluşturun"
+        },
+        "manage": {
+            "title": "Yönet",
+            "description": "Otomatik uyumluluk, sermaye tablosu yönetimi ve yatırımcı ilişkileri"
+        },
+        "distribute": {
+            "title": "Dağıt",
+            "description": "Birden fazla yargı bölgesi ve platform genelinde sorunsuz dağıtım"
+        }
+    },
+    "pricing": {
+        "title": "Tokenizasyonun Her Aşaması için Esnek Planlar",
+        "subtitle": "İhtiyaçlarınıza uygun planı seçin. Varlıklarınız büyüdükçe sorunsuz bir şekilde ölçeklendirin.",
+        "starter": {
+            "name": "Başlangıç",
+            "description": "Tokenizasyon yolculuğuna başlayan girişimler ve küçük projeler için mükemmel.",
+            "button": "Başlayın"
+        },
+        "professional": {
+            "name": "Profesyonel",
+            "description": "Gelişmiş uyumluluk ve özelleştirmeye ihtiyaç duyan büyüyen şirketler için.",
+            "button": "Ücretsiz Denemeyi Başlat"
+        },
+        "enterprise": {
+            "name": "Kurumsal",
+            "description": "Büyük kurumlar ve yüksek hacimli ihraççılar için özel çözümler.",
+            "button": "Satış Ekibiyle İletişime Geç"
+        }
+    },
+    "common": {
+        "learnMore": "Daha Fazla Bilgi",
+        "getStarted": "Başlayın",
+        "contactUs": "Bize Ulaşın",
+        "readMore": "Devamını Oku"
+    }
+}
